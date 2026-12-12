@@ -1,0 +1,72 @@
+{
+  "background": "none",
+  "layout": {
+    "center": [
+      {
+        "id": "omarchy.indicators"
+      },
+      {
+        "id": "radam.clock",
+        "format": "ddd d MMM HH:mm",
+        "formatAlt": "d MMMM 'W'ww yyyy",
+        "verticalFormat": "HH\n—\nmm"
+      },
+      {
+        "id": "omarchy.spacer"
+      },
+      {
+        "id": "radam.workspaces"
+      }
+    ],
+    "centerBegin": [],
+    "centerEnd": [],
+    "left": [
+      {
+        "id": "radam.menu"
+      },
+      {
+        "id": "radam.rightpill"
+      },
+      {
+        "id": "omarchy.power"
+      },
+      {
+        "id": "omarchy.monitor"
+      },
+      {
+        "id": "omarchy.network"
+      },
+      {
+        "id": "omarchy.audio"
+      },
+      {
+        "id": "omarchy.bluetooth"
+      },
+      {
+        "id": "omarchy.system-update"
+      },
+      {
+        "id": "omarchy.keyboard-layout"
+      },
+      {
+        "id": "omarchy.camera"
+      },
+      {
+        "id": "omarchy.tray",
+        "pinned": [],
+        "hidden": []
+      }
+    ],
+    "right": [
+      {
+        "id": "radam.sysstats"
+      }
+    ],
+    "tray": [
+      {
+        "id": "omarchy.agents"
+      }
+    ]
+  },
+  "position": "top"
+}

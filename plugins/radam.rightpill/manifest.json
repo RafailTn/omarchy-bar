@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "radam.rightpill",
+  "name": "Right Pill",
+  "version": "1.0.0",
+  "author": "radam",
+  "description": "Draws one rounded capsule behind the widgets that follow it in its section",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": { "displayName": "Right Pill", "description": "Capsule behind the widgets after it", "category": "Layout", "allowMultiple": false, "defaultSection": "right" }
+}

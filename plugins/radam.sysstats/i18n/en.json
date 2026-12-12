@@ -1,0 +1,7 @@
+{
+  "tooltip": "RAM: %2 / %3 GiB\nCPU: %1%\nVRAM: %5\nGPU: %4",
+  "gpuOff": "asleep",
+  "gpuNone": "not found",
+  "gpuPercent": "%1%",
+  "vram": "%1 / %2 GiB"
+}

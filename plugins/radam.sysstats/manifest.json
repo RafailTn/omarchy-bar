@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "radam.sysstats",
+  "name": "System Stats",
+  "version": "1.0.0",
+  "author": "radam",
+  "description": "CPU, RAM, GPU and VRAM usage in the bar",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": { "displayName": "System Stats", "description": "CPU, RAM, GPU and VRAM usage", "category": "System", "allowMultiple": false, "defaultSection": "centerBegin" }
+}
